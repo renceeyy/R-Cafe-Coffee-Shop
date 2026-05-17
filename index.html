@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R'Cafe | Activity 4</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="video-container">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="bg.MP4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <header>
+        <div class="logo">R<span>'</span>CAFE</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="music-dock">
+    <div class="dock-header">
+        <span class="pulse-icon"></span>
+        <h6>R'Cafe's Playlist</h6>
+    </div>
+    <div class="spotify-wrapper">
+        <iframe 
+            style="border-radius:0px" 
+            src="https://open.spotify.com/embed/playlist/0bsQMxmaoQ3rf9nu9udGFg?si=8650e4beab4e42fe" 
+            width="100%" 
+            height="80" 
+            frameBorder="0" 
+            scrolling="no"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+            loading="lazy">
+        </iframe>
+    </div>
+</div>
+
+    <main>
+        <section id="home" class="page">
+            <div class="hero-text">
+                <h1>DO YOU GET DEJA <span>BREW?</span></h1>
+                <p>ELEVATE YOUR EVERYDAY COFFEE ONLY AT R'CAFE</p>
+            </div>
+        </section>
+
+        <section id="menu" class="page">
+            <div class="glass-container">
+                <h2 class="section-title">THE <span>COLLECTION</span></h2>
+                
+                <input type="radio" name="menu-tabs" id="tab-coffee" checked hidden>
+                <input type="radio" name="menu-tabs" id="tab-milktea" hidden>
+                <input type="radio" name="menu-tabs" id="tab-noncoffee" hidden>
+                <input type="radio" name="menu-tabs" id="tab-pastries" hidden>
+                <input type="radio" name="menu-tabs" id="tab-sandwiches" hidden>
+
+                <div class="tab-controls">
+                    <label for="tab-coffee">Coffee</label>
+                    <label for="tab-milktea">Milk Tea</label>
+                    <label for="tab-noncoffee">Non-Coffee</label>
+                    <label for="tab-pastries">Pastries</label>
+                    <label for="tab-sandwiches">Sandwiches</label>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-pane coffee-list">
+                        <div class="menu-row"><span>Espresso Shot</span><div class="dots"></div><span>₱100</span></div>
+                        <div class="menu-row"><span>Spanish Latte</span><div class="dots"></div><span>₱150</span></div>
+                        <div class="menu-row"><span>Caramel Macchiato</span><div class="dots"></div><span>₱170</span></div>
+                        <div class="menu-row"><span>Iced Americano</span><div class="dots"></div><span>₱100</span></div>
+                        <div class="menu-row"><span>Cold Brew Signature</span><div class="dots"></div><span>₱140</span></div>
+                        <div class="menu-row"><span>Sea Salt Latte</span><div class="dots"></div><span>₱180</span></div>
+                    </div>
+                    <div class="tab-pane milktea-list">
+                        <div class="menu-row"><span>Classic Pearl</span><div class="dots"></div><span>₱120</span></div>
+                        <div class="menu-row"><span>Matcha Cheese Foam</span><div class="dots"></div><span>₱175</span></div>
+                        <div class="menu-row"><span>Okinawa Brown Sugar</span><div class="dots"></div><span>₱150</span></div>
+                        <div class="menu-row"><span>Wintermelon Rock Salt</span><div class="dots"></div><span>₱145</span></div>
+                        <div class="menu-row"><span>Dark Chocolate</span><div class="dots"></div><span>₱160</span></div>
+                    </div>
+                    <div class="tab-pane noncoffee-list">
+                        <div class="menu-row"><span>Berry Tea</span><div class="dots"></div><span>₱130</span></div>
+                        <div class="menu-row"><span>Signature Hot Choco</span><div class="dots"></div><span>₱140</span></div>
+                        <div class="menu-row"><span>Matcha Pure Latte</span><div class="dots"></div><span>₱160</span></div>
+                        <div class="menu-row"><span>Pink Lemonade</span><div class="dots"></div><span>₱110</span></div>
+                    </div>
+                    <div class="tab-pane pastries-list">
+                        <div class="menu-row"><span>Butter Croissant</span><div class="dots"></div><span>₱95</span></div>
+                        <div class="menu-row"><span>Cinnamon Rolls</span><div class="dots"></div><span>₱110</span></div>
+                        <div class="menu-row"><span>Strawberry Cheesecake</span><div class="dots"></div><span>₱220</span></div>
+                        <div class="menu-row"><span>Dubai Chewy Choco</span><div class="dots"></div><span>₱125</span></div>
+                        <div class="menu-row"><span>Blueberry Muffin</span><div class="dots"></div><span>₱90</span></div>
+                    </div>
+                    <div class="tab-pane sandwiches-list">
+                        <div class="menu-row"><span>Grilled Cheese</span><div class="dots"></div><span>₱180</span></div>
+                        <div class="menu-row"><span>Chicken Pesto Panini</span><div class="dots"></div><span>₱210</span></div>
+                        <div class="menu-row"><span>Tuna Melt</span><div class="dots"></div><span>₱190</span></div>
+                        <div class="menu-row"><span>Egg Drop Special</span><div class="dots"></div><span>₱165</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="about" class="page">
+    <div class="glass-container compact-wide">
+        <h2 class="section-title">OUR <span>STORY</span></h2>
+        <div class="about-content">
+            <p class="long-paragraph">
+                Started in 2026, R'Cafe is our take on what a neighborhood hang-out should be. We’re located in the heart of Marikina, serving up small-batch roasts and signature milk teas for people who actually care about what's in their cup. Whether you're here to grind through some work, catch up with friends, or just vibe to our lo-fi playlists, we’ve built this space to be your second home. No ego, no complicated menus—just high-quality beans, precise brewing, and a quiet spot to clear your head. Drop by, grab a latte, and stay a while.
+            </p>
+            <p class="tagline">GOOD COFFEE. BETTER VIBES. R'CAFE.</p>
+        </div>
+    </div>
+</section>
+
+        <section id="contact" class="page">
+            <div class="glass-container">
+                <h2 class="section-title">FIND <span>US</span></h2>
+                <div class="contact-flex">
+                    <div class="c-box"><h6>LOCATION</h6><p>23 J.P. Rizal St., Brgy. Concepcion Uno<br>Marikina City, 1801</p></div>
+                    <div class="c-box"><h6>HOURS</h6><p>Mon-Fri: 10AM - 11PM<br>Sat-Sun: 11AM - 3AM</p></div>
+                    <div class="c-box"><h6>SOCIAL & INQUIRIES</h6><p>@rcafe.ph<br>hello@rcafe.ph</p></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 R'Cafe Marikina. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
